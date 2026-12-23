@@ -4,8 +4,8 @@ We use [Classroom50](https://classroom50.org), which gives you your own GitHub r
 
 ## Before the first assignment
 
-1. Give us your GitHub username, so we can add you to the class roster.
-2. Watch for an email from GitHub inviting you to `2027-mpp-30538`, and accept it.
+1. Send us your GitHub username using the form in the welcome email, so we can add you to the class roster.
+2. Watch for an email from GitHub inviting you to `2027-mpp-30538`, and accept it within 7 days. Assignment links will not work until you do.
 
 ## Each assignment
 
@@ -14,13 +14,13 @@ We use [Classroom50](https://classroom50.org), which gives you your own GitHub r
 3. Do your work on a branch, open a pull request, and merge it into `main` before the deadline.
 4. Check on GitHub.com that your files are on `main`. We only grade what is on `main` at the deadline.
 
-If the link says **Not a member yet**, post on Ed so we can add you to the roster.
+If the link says **Not a member yet**, check that you accepted the GitHub invitation. If you never got one, post on Ed so we can add you to the roster.
 
-## Optional: accept from the command line
+## Assignments with a partner or group
 
-```bash
-gh extension install foundation50/gh-student
-gh student accept 2027-mpp-30538 <classroom> <assignment>
-```
+You share one repo, and only one of you should create the group.
 
-This needs the [GitHub CLI](https://cli.github.com) (on a Mac, `brew install gh`).
+1. The first person opens the accept link, clicks **Create group**, and accepts the assignment.
+2. That person clicks **Manage my group** and adds the others by GitHub username.
+3. Everyone else opens the same link after they have been added. Do not create a second group.
+4. Everyone clones the shared repo.
