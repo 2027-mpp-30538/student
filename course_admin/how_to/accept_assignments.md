@@ -24,3 +24,5 @@ Everyone in the group shares one repo and only one of you should create the grou
 
 1. The first person opens the accept link, clicks **Create group**, and accepts the assignment.
 2. That person clicks **Manage my group** and adds the others by GitHub username.
+3. Everyone else opens the same link after they have been added. Do not create a second group.
+4. Everyone clones the shared repo.

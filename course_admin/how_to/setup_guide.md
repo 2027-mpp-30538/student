@@ -54,7 +54,7 @@ cd student
 
 ## 6. Clone your first problem set
 
-Each problem set has its own template repository, which you will clone to your computer. You record your answers in the copy on your computer and then `git push` to submit.
+Each problem set has its own template repository, which you will clone to your computer. You record your answers in the copy on your computer, then submit by merging your work into `main`.
 
 1. Open the accept link in Problem Set 1 and accept the assignment. See [Accepting and submitting assignments](accept_assignments.md).
 2. Click **Open repository**. On that page, click the green **Code** button, choose **HTTPS**, and copy the address.
