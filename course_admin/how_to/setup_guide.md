@@ -1,5 +1,7 @@
 # Setup guide
 
+Every computer is different, so setup problems vary from student to student, and you should expect to troubleshoot. **Budget about 5 hours for technical setup in week 1, in addition to the problem set itself.**
+
 If you get stuck, ask at lab or post on Ed.
 
 # Before your first class
