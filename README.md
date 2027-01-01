@@ -6,6 +6,3 @@ Winter 2027, Harris School of Public Policy, University of Chicago. Professors P
 
 Follow the [setup guide](course_admin/how_to/setup_guide.md) before your first class.
 
-## Looking for problem set material?
-
-Go to [problem sets](problem_sets/README.md).
