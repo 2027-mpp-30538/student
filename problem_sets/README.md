@@ -1,0 +1,4 @@
+# Problem sets
+
+- **Accept and submit problem sets:** [Classroom50](https://classroom50.org/2027-mpp-30538/ppha-30538-2027/assignments)
+- **Solutions:** posted on [Canvas](https://canvas.uchicago.edu/courses/76978) after the deadline
