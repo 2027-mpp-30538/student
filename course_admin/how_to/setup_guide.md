@@ -44,12 +44,18 @@ A fork is your own copy of the course materials -- the repository that this docu
 
 1. Follow the instructions to install [GitHub CLI](https://cli.github.com/).
 2. Open Terminal (Mac) or PowerShell (Windows), type `gh auth login`, and follow the steps.
+3. Tell git who you are, so that your name is attached to your commits. You only need to do this once per computer. Run these with your own name and the email address on your GitHub account:
+
+   ```
+   git config --global user.name "Your Name"
+   git config --global user.email "you@example.com"
+   ```
 
 ## 5. Clone your fork to your computer
 
 Cloning copies your fork from GitHub to your computer. In Terminal or PowerShell, go to the folder where you want to keep the course materials. Then run this with your own username:
 
-```bash
+```
 git clone https://github.com/YOUR-USERNAME/student.git
 cd student
 ```
@@ -63,7 +69,7 @@ Each problem set has its own template repository, which you will clone to your c
 3. In Terminal or PowerShell, go back to the folder where you keep your course materials. If you just finished step 5, you are inside the `student` folder, so run `cd ..` first. Don't clone one repo inside another.
 4. Type `git clone`, then a space, then paste the address. It will look like this:
 
-   ```bash
+   ```
    git clone https://github.com/2027-mpp-30538/ppha-30538-2027-ps1-YOUR-USERNAME.git
    ```
 
@@ -90,7 +96,7 @@ You need these to render your problem sets to PDF.
 
 1. From inside the `student` folder, run:
 
-   ```bash
+   ```
    conda env create -f environment.yml
    conda activate dap
    python -m ipykernel install --user --name dap --display-name "dap"
