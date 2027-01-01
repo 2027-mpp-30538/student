@@ -12,6 +12,7 @@ dependencies:
   - matplotlib
   - pandas
   - plotnine
+  - pydeck
   - pyogrio
   - scikit-learn
   - seaborn
